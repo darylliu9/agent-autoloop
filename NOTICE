@@ -1,0 +1,10 @@
+Agent Autoloop source snapshot
+
+Based on Agent Autoloop by 数字生命卡兹克 and the upstream contributors.
+Upstream repository: https://github.com/KKKKhazix/agent-autoloop
+Upstream base: https://github.com/KKKKhazix/agent-autoloop/commit/750526abf22c0b457c0aad20ea3c7fb1e65653ed
+See LICENSE for the original copyright notice and MIT license.
+
+Local changes by bentun cover the Windows administrator test, MCP test cleanup,
+and ignore rules for local Maestro state. This snapshot credits those changes
+under the darylliu9 GitHub account.

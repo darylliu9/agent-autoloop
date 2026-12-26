@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+*.log
+.claude/
+
+# Maestro 本机检索索引、进程和使用记录
+/.workflow/kg/
+/.workflow/search-cache.json
+/.workflow/search-daemon.json
+/.workflow/wiki-index.json
+/.workflow/wiki-index-publisher.lock
+/.workflow/spec-analytics.jsonl
